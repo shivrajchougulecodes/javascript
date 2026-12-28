@@ -18,7 +18,7 @@ var name = "Chougule";
 console.log(name);
 
 let student = [
-    {name : "shivraj",age: 21}.
+    {name : "shivraj",age: 21},
     {name : "Niranjen", age: 24},
     {name : "Suhas", age: 21},
     {name : "Sharad", age : 27}
